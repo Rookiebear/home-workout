@@ -1,0 +1,14 @@
+種目の画像は free-exercise-db（https://github.com/yuhonas/free-exercise-db）のものです。
+ライセンス：The Unlicense（パブリックドメイン相当）
+
+db_bench_press	Dumbbell_Bench_Press
+db_one_arm_row	One-Arm_Dumbbell_Row
+db_bulgarian_split_squat	Split_Squat_with_Dumbbells
+db_lateral_raise	Side_Lateral_Raise
+db_incline_press	Incline_Dumbbell_Press
+db_chest_supported_row	Dumbbell_Incline_Row
+db_rdl	Stiff-Legged_Dumbbell_Deadlift
+db_single_leg_calf_raise	Standing_Dumbbell_Calf_Raise
+sliding_leg_curl	Ball_Leg_Curl
+db_incline_curl	Incline_Dumbbell_Curl
+db_seated_french_press	Seated_Triceps_Press
